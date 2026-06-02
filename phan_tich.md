@@ -1,0 +1,3 @@
+- Parameterized logging giup SLF4J chi format chuoi khi muc log duoc bat ra, nen tranh tao String trung gian khong can thiet.
+- Dung `{}` lam log ro rang va DRY hon, khong phai noi chuoi bang `+` nen code gon va de doc hon.
+- Cach nay giam ap luc CPU va garbage collection khi log bi tat o muc hien tai hoac muc cao hon.
